@@ -1,0 +1,6 @@
+item_code,item_name,item_group,stock_uom,is_stock_item,valuation_rate,standard_rate,opening_stock,default_warehouse
+A-001,Camera Lens 50mm,Products,Nos,1,150.00,200.00,10,Stores - JK
+A-002,Tripod Stand Pro,Products,Nos,1,45.00,70.00,5,Stores - JK
+A-007,Studio Flash Light,Products,Pcs,1,750.00,850.00,0,Stores - JK
+A-022,Reflector Board,Products,Pcs,1,600.00,800.00,0,Stores - JK
+A-030,Softbox Lighting Kit,Products,Set,1,800.00,1000.00,0,Stores - JK

@@ -1,0 +1,4 @@
+posting_date,customer,bill_no,item_code,item_name,qty,rate,discount_amount,warehouse,payment_status
+2026-08-05,Ajmal Baghlan,7368,A-007,Studio Flash Light,3,850.00,50.00,Stores - JK,Paid
+2026-08-05,Ajmal Baghlan,7368,A-022,Reflector Board,2,800.00,0.00,Stores - JK,Paid
+2026-08-06,Faiz Mohammad,7369,A-030,Softbox Lighting Kit,10,1000.00,0.00,Stores - JK,Paid
